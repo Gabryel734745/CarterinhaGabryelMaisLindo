@@ -30,7 +30,7 @@ fun CarteirinhaScreen(
     ) {
 
         Image(
-            painter = painterResource(id = R.drawable.img),
+            painter = painterResource(id = R.drawable.fundo13),
             contentDescription = "Fundo",
             modifier = Modifier
                 .fillMaxSize()
@@ -47,7 +47,7 @@ fun CarteirinhaScreen(
         ) {
 
             Image(
-                painter = painterResource(id = R.drawable.img_1),
+                painter = painterResource(id = R.drawable.senai_rosa_animais),
                 contentDescription = "Logo Senai",
                 modifier = Modifier
                     .fillMaxWidth(0.72f)
